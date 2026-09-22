@@ -11,13 +11,14 @@ export const TabsNav = ({onClick, activeTab}: IOwnPros) => {
   return (
     <div className='tabs-nav'>
         {
-          data.map((tab, index) => <Tab 
-                                      key={tab.title} 
-                                      title={tab.title} 
-                                      onClick={() => onClick(index)}
-                                      active={index === activeTab} 
-                                    />
-                                  )
+          data.map((tab, index) => 
+          <Tab 
+            key={tab.title} 
+            title={tab.title} 
+            onClick={() => onClick(index)}
+            active={index === activeTab} 
+          />
+        )
         }
       </div>
   )
