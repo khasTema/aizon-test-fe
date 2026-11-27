@@ -12,5 +12,9 @@ export const tabsData: TabsData[] = [
     {
       title: 'tab 3',
       content: 'Content of tab 3'
+    },
+    {
+      title: 'tab 4',
+      content: 'Content of tab 4'
     }
   ]
